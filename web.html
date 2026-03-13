@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="web.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="nav">
+          <div id="logo">
+            <img src="images/logo.jpg" alt="web_logo" />
+          </div>
+          <input
+            type="search"
+            name="search"
+            id="search_bar"
+            placeholder="Search Books..."
+          />
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#cart">Cart</a></li>
+            <li><a href="#login">Login</a></li>
+            <li><a href="#categories">Categories</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero_content">
+          <div class="hero_text">
+            <p class="hero_tag">New arrivals every week</p>
+            <h1>BOOK STORE</h1>
+            <h5>
+              Welcome to online book store . here you can buy every genre and
+              authors Book online delivered at your home.
+            </h5>
+            <div class="hero_buttons">
+              <a href="#products"><button class="btns">Shop Now</button></a>
+              <a href="#categories"
+                ><button class="to_cart">Browse Genres</button></a
+              >
+            </div>
+          </div>
+
+          <div class="hero_panel">
+            <h3>Why readers choose us</h3>
+            <div class="hero_points">
+              <p>Fast home delivery</p>
+              <p>Fantasy, science, history and more</p>
+              <p>Simple search and instant ordering</p>
+            </div>
+            <div class="hero_stats">
+              <div>
+                <strong>1200+</strong>
+                <span>Books</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>Orders</span>
+              </div>
+              <div>
+                <strong>4.9</strong>
+                <span>Rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" id="categories">
+        <h3>Genres</h3>
+        <ul id="genre">
+          <li>
+            <a href="#" data-genre="All" class="genre_filter active">All</a>
+          </li>
+          <li>
+            <a href="#" data-genre="History" class="genre_filter">History</a>
+          </li>
+          <li>
+            <a href="#" data-genre="Fantasy" class="genre_filter">Fantasy</a>
+          </li>
+          <li>
+            <a href="#" data-genre="Philosophy" class="genre_filter"
+              >Philosophy</a
+            >
+          </li>
+          <li>
+            <a href="#" data-genre="Science" class="genre_filter">Science</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="featured_books" id="products">
+        <h2>Featured books</h2>
+        <p id="no_results">No books found for this search and genre.</p>
+        <div class="books_container">
+          <div class="card">
+            <img src="images/Clash of Kings.jpg" alt="A Clash of Kings" />
+
+            <div class="card_content">
+              <p class="price">$50</p>
+              <h4 class="title">A Clash of Kings</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="images/Subtle art of not giving a fuck.webp"
+              alt="Subtle art of not giving a f*ck"
+            />
+
+            <div class="card_content">
+              <p class="price">$30</p>
+              <h4 class="title">Subtle Art of Not Giving a F*ck</h4>
+              <p class="genre">Philosophy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/Fire and blood.webp" alt="Fire and Blood" />
+
+            <div class="card_content">
+              <p class="price">$40</p>
+              <h4 class="title">Fire And Blood</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="images/71dS9kgV2aL._UF1000,1000_QL80_.jpg"
+              alt="The Silent Harbor"
+            />
+            <div class="card_content">
+              <p class="price">$32</p>
+              <h4 class="title">The Silent Harbor</h4>
+              <p class="genre">History</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/AKOTSK.jpg" alt="AKOTSK" />
+            <div class="card_content">
+              <p class="price">$28</p>
+              <h4 class="title">A Knight of Seven Kingdoms</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <br />
+      <section class="products">
+        <h2>More books</h2>
+        <div class="books_container">
+          <div class="card">
+            <img
+              src="images/The world of ice and fire.jpg"
+              alt="The world of Ice and Fire"
+            />
+
+            <div class="card_content">
+              <p class="price">$50</p>
+              <h4 class="title">The world of Ice and Fire</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/The war of roses.jpg" alt="War of Roses" />
+
+            <div class="card_content">
+              <p class="price">$40</p>
+              <h4 class="title">War of Roses</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/Fire and blood.webp" alt="Fire and Blood" />
+
+            <div class="card_content">
+              <p class="price">$40</p>
+              <h4 class="title">Fire And Blood</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/A Feast for crows.jpg" alt="A Feast For Crows" />
+
+            <div class="card_content">
+              <p class="price">$26</p>
+              <h4 class="title">A Feast for Crows</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/winds of winter.jpg" alt="Winds of Winter" />
+
+            <div class="card_content">
+              <p class="price">$35</p>
+              <h4 class="title">Winds of Winter</h4>
+              <p class="genre">Science</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="images/A Dance with Dragons.jpg"
+              alt="A Dance with Dragons"
+            />
+
+            <div class="card_content">
+              <p class="price">$31</p>
+              <h4 class="title">A Dance with Dragons</h4>
+              <p class="genre">Fantasy</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/Storm of swords.jpg" alt="A Storm of Swords" />
+
+            <div class="card_content">
+              <p class="price">$29</p>
+              <h4 class="title">A Storm of Swords</h4>
+              <p class="genre">History</p>
+              <div class="card_buttons">
+                <button class="to_cart">Add to Cart</button>
+                <button class="buy_now btns">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cart_section" id="cart">
+        <h2>Your cart</h2>
+        <div class="cart_summary">
+          <p>Total Items: <strong id="cart_count">0</strong></p>
+          <p>Total Price: <strong id="cart_total">$0</strong></p>
+          <button class="btns" id="clear_cart">Clear Cart</button>
+        </div>
+      </section>
+
+      <section class="login_section" id="login">
+        <h2>Login</h2>
+        <form id="login_form">
+          <input type="email" id="email" placeholder="Email" required />
+          <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required
+          />
+          <button type="submit" class="btns">Login</button>
+        </form>
+        <p id="login_msg"></p>
+      </section>
+
+      <section class="order_modal" id="order_modal">
+        <div class="order_box">
+          <div class="order_header">
+            <h2>Book details</h2>
+            <button id="close_modal" class="close_modal">X</button>
+          </div>
+          <form id="order_form">
+            <input type="text" id="order_book" placeholder="Book" readonly />
+            <input type="text" id="order_price" placeholder="Price" readonly />
+            <input
+              type="text"
+              id="customer_name"
+              placeholder="Your Name"
+              required
+            />
+            <input
+              type="tel"
+              id="customer_phone"
+              placeholder="Phone Number"
+              required
+            />
+            <textarea
+              id="customer_address"
+              placeholder="Delivery Address"
+              required
+            ></textarea>
+            <input
+              type="number"
+              id="order_quantity"
+              placeholder="Quantity"
+              min="1"
+              value="1"
+              required
+            />
+            <button type="submit" class="btns">Confirm Order</button>
+          </form>
+          <p id="order_msg"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <ul>
+        <li>
+          <a href="https://www.instagram.com" target="_blank" rel="noreferrer"
+            >Insta</a
+          >
+        </li>
+        <li>
+          <a href="https://www.facebook.com" target="_blank" rel="noreferrer"
+            >Facebook</a
+          >
+        </li>
+        <li>
+          <a href="https://www.twitter.com" target="_blank" rel="noreferrer"
+            >Twitter</a
+          >
+        </li>
+      </ul>
+
+      <p>© 2026 BOOK SITE. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+      const cards = document.querySelectorAll(".card");
+      const searchInput = document.getElementById("search_bar");
+      const genreFilters = document.querySelectorAll(".genre_filter");
+      const cartCount = document.getElementById("cart_count");
+      const cartTotal = document.getElementById("cart_total");
+      const clearCartBtn = document.getElementById("clear_cart");
+      const loginForm = document.getElementById("login_form");
+      const loginMsg = document.getElementById("login_msg");
+      const noResults = document.getElementById("no_results");
+      const orderModal = document.getElementById("order_modal");
+      const closeModal = document.getElementById("close_modal");
+      const orderForm = document.getElementById("order_form");
+      const orderBook = document.getElementById("order_book");
+      const orderPrice = document.getElementById("order_price");
+      const orderQuantity = document.getElementById("order_quantity");
+      const orderMsg = document.getElementById("order_msg");
+      let selectedGenre = "All";
+      let totalItems = 0;
+      let totalPrice = 0;
+
+      function applyFilters() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const title = card.querySelector(".title").textContent.toLowerCase();
+          const genre = card.querySelector(".genre").textContent;
+          const matchesSearch = title.includes(query);
+          const matchesGenre =
+            selectedGenre === "All" || genre === selectedGenre;
+          const showCard = matchesSearch && matchesGenre;
+
+          card.style.display = showCard ? "flex" : "none";
+
+          if (showCard) {
+            visibleCount += 1;
+          }
+        });
+
+        noResults.style.display = visibleCount === 0 ? "block" : "none";
+      }
+
+      searchInput.addEventListener("input", applyFilters);
+
+      genreFilters.forEach((link) => {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          selectedGenre = link.dataset.genre;
+
+          genreFilters.forEach((item) => item.classList.remove("active"));
+          link.classList.add("active");
+          applyFilters();
+        });
+      });
+
+      function updateCartView() {
+        cartCount.textContent = totalItems;
+        cartTotal.textContent = `$${totalPrice}`;
+      }
+
+      document.querySelectorAll(".to_cart").forEach((button) => {
+        button.addEventListener("click", () => {
+          const card = button.closest(".card");
+          const priceText = card
+            .querySelector(".price")
+            .textContent.replace("$", "");
+          const price = Number(priceText);
+
+          totalItems += 1;
+          totalPrice += price;
+          updateCartView();
+        });
+      });
+
+      document.querySelectorAll(".buy_now").forEach((button) => {
+        button.addEventListener("click", () => {
+          const card = button.closest(".card");
+          const title = card.querySelector(".title").textContent;
+          const price = card.querySelector(".price").textContent;
+
+          orderBook.value = title;
+          orderPrice.value = price;
+          orderQuantity.value = 1;
+          orderMsg.textContent = "";
+          orderModal.style.display = "flex";
+        });
+      });
+
+      closeModal.addEventListener("click", () => {
+        orderModal.style.display = "none";
+      });
+
+      orderModal.addEventListener("click", (event) => {
+        if (event.target === orderModal) {
+          orderModal.style.display = "none";
+        }
+      });
+
+      clearCartBtn.addEventListener("click", () => {
+        totalItems = 0;
+        totalPrice = 0;
+        updateCartView();
+      });
+
+      loginForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const email = document.getElementById("email").value.trim();
+
+        loginMsg.textContent = `Welcome back, ${email}`;
+        loginForm.reset();
+      });
+
+      orderForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const quantity = Number(orderQuantity.value);
+        const singlePrice = Number(orderPrice.value.replace("$", ""));
+        const finalPrice = singlePrice * quantity;
+
+        orderMsg.textContent = `Order confirmed for ${orderBook.value}. Total: $${finalPrice}`;
+        totalItems += quantity;
+        totalPrice += finalPrice;
+        updateCartView();
+        orderForm.reset();
+        orderModal.style.display = "none";
+      });
+
+      applyFilters();
+    </script>
+  </body>
+</html>
